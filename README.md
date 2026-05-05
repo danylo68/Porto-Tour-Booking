@@ -1,7 +1,7 @@
 
 # Porto-Tour-Booking
 
-Ce projet est une application de réservation de tours à Porto, construite avec Vue 3 + Vite.
+Ce projet est une application de réservation à Porto, construite avec Vue 3 + Vite.
 
 ---
 
