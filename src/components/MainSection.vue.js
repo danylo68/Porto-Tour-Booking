@@ -5,8 +5,8 @@ const zoomImage = (src) => {
 };
 const logeas = {
     title: 'Appartement "Videira" pour quatres personnes',
-    description: 'L appartement 1 est au premier niveau : un appartement avec terrasse de 30 m², deux chambres, une salle d’eau avec douche, lavabo et WC.',
-    prix: '400,00 euros la semaine',
+    description: 'L appartement 1 est au premier niveau : Accessible par cinq Marches, un appartement avec terrasse de 30 m², deux chambres, une cuisine, une salle d’eau avec douche, lavabo et WC.',
+    prix: '100,00 euros par jour',
 };
 const products = [
     {
