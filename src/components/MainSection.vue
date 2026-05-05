@@ -42,8 +42,8 @@ const zoomImage = (src: string) => {
 
 const logeas = {
   title: 'Appartement "Casa da Videira" pour quatres personnes',
-  description: 'Situé au premier étage, cet appartement lumineux offre une agréable terrasse de 30 m² idéale pour vos moments de détente. Il comprend deux chambres confortables, ainsi qu une salle d eau moderne équipée d une douche, d un lavabo et de WC.',
-  prix: 'Prix: 400,00 euros la semaine',
+  description: 'Situé au premier étage,accessible par cinq marches cet appartement lumineux offre une agréable terrasse de 30 m² idéale pour vos moments de détente. Il comprend deux chambres confortables, une cuisine ainsi qu une salle d eau moderne équipée d une douche, d un lavabo et de WC.',
+  prix: 'Prix: 100,00 euros par jour',
 }
 
 const products = [
