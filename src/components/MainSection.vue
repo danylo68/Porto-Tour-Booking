@@ -69,28 +69,28 @@ const products = [
     imageAlt: 'Table sur terrasse',
   },
   {
-      id: 2,
+      id: 4,
       name: 'Cuisine aménagée.',
       href: '#',
-      imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749822828/cuisado_vfxwo7.jpg',
+      imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1796666719/IMG_7506_rmtjl9.jpg',
       imageAlt: 'Cuisine aménagée et Bar.',
     },
   {
-    id: 4,
+    id: 5,
     name: 'Appt 1 Salon',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749802748/salon1_xh5hio.jpg',
     imageAlt: 'Appt 1 Salon',
   },
   {
-    id: 5,
+    id: 6,
     name: 'Salon clair et spacieux',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/a_180/v1749802726/anta2_qtnygp.jpg',
     imageAlt: 'Salon clair et spacieux',
   },
   {
-    id: 6,
+    id: 7,
     name: 'Salle de bains moderne',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/a_180/v1749802728/banosgr1_hmf7vi.jpg',
@@ -98,14 +98,14 @@ const products = [
   },
  
   {
-    id: 7,
+    id: 8,
     name: 'Chambre 1 avec lit double',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749802731/chambre2_xncvz2.jpg',
     imageAlt: 'Chambre 1 avec lit double',
   },
   {
-    id: 8,
+    id: 9,
     name: 'Chambre 2 avec lit double',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749802731/chambre1_qont9e.jpg',
@@ -113,11 +113,27 @@ const products = [
   
   },
   {
-    id: 8,
+    id: 10,
     name: 'Jardin autour de la maison',
     href: '#',
     imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749827102/jardim_hmekf2.jpg',
     imageAlt: 'Jardin autour de la maison',
+  
+  },
+    {
+    id: 11,
+    name: 'Extérieur de la maison',
+    href: '#',
+    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1796668471/IMG_1228_iwjyat.jpg',
+    imageAlt: 'Extérieur de la maison',
+  
+  },
+    {
+    id: 12,
+    name: 'Extérieur de la maison',
+    href: '#',
+    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1796668470/IMG_1221_on92y0.jpg',
+    imageAlt: 'Extérieur de la maison',
   
   },
 ]
