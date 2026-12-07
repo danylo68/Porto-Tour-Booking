@@ -101,14 +101,14 @@ const products = [
     id: 8,
     name: 'Chambre 1 avec lit double',
     href: '#',
-    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749802731/chambre2_xncvz2.jpg',
+    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1780052283/bedroom2_qzgkff.jpg',
     imageAlt: 'Chambre 1 avec lit double',
   },
   {
     id: 9,
     name: 'Chambre 2 avec lit double',
     href: '#',
-    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1749802731/chambre1_qont9e.jpg',
+    imageSrc: 'https://res.cloudinary.com/dp17akqzu/image/upload/v1780052283/bedroom1_jo4vjm.jpg',
     imageAlt: 'Chambre 2 avec lit double',
   
   },
