@@ -39,7 +39,7 @@ const zoomImage = (src: string) => {
   const logeas = 
     { title: "Appartement 'Casa do Sol' rez-de-chaussée pour deux personnes",
     description:"Profitez d’un appartement cosy et fonctionnel situé en rez-de-chaussée, idéal pour une escapade en solo ou en couple. Il dispose d’une chambre confortable et d’une salle d’eau moderne avec douche, lavabo et WC, cuisine ouverte sur l'espace à vivre. Parfait pour un séjour agréable dans un cadre paisible.",
-    prix :"Prix: 80,00 euros par jour."
+    prix :"Prix: LOUE "
     } 
     
   
